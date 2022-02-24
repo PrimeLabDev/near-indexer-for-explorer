@@ -7,11 +7,9 @@
 
 **/.ipynb_checkpoints/*
 # Editor config files
-.vscode
 .idea
 
 # Python env
-.env
 *.pyc
 venv
 
@@ -26,3 +24,5 @@ tmp/
 # Vim tmp files
 *.swp
 rusty-tags.vi
+config.bat
+node_modules
